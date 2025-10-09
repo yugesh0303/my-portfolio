@@ -29,7 +29,7 @@ const Projects = () => {
           ))}
         </div>
         <div className='text-center mt-12'>
-          < a href='#' className=' inline-flex items-center px-6 py-3 bg-purple rounded-lg font-medium hover:bg-purple-700 transition duration-300'>
+          < a href='https://github.com/yugesh0303?tab=repositories' className=' inline-flex items-center px-6 py-3 bg-purple rounded-lg font-medium hover:bg-purple-700 transition duration-300'>
             <span>View All Projects</span>
             <FaArrowRight className='ml-2'/>
           </a>
