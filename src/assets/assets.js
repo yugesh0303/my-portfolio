@@ -113,7 +113,7 @@ export const projects = [
     tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Markdown"],
     icons: [FaReact, FaCloud],
     demo: "#",
-    code: "#",
+    code: "https://github.com/yugesh0303/my-portfolio",
   },
   {
     title: "SharePoint Webparts",
