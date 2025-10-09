@@ -46,7 +46,7 @@ const Contact = () => {
             <p>
               <span className="text-purple font-semibold">LinkedIn:</span>{" "}
               <a
-                href="www.linkedin.com/in/yugesh-nalin-r-3494a0293"
+                href="https://www.linkedin.com/in/yugesh-nalin-r-3494a0293/"
                 target="_blank"
                 rel="noreferrer"
                 className="hover:text-purple transition"
